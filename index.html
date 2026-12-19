@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive procedural 3D fish and motion experiment.">
+<meta name="theme-color" content="#101d25">
+<title>Current Lab — Sathwik Studio</title>
+<link rel="stylesheet" href="./styles.css">
+<script type="module" src="./src/app.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span class="mark" aria-hidden="true">≈</span> Current Lab</a><span class="studio">Sathwik Studio</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">PROCEDURAL MOTION STUDY</p><h1>Life in motion.</h1><p>Explore a digital fish shaped by geometry, light and animated currents.</p></div><span class="tag">WebGL · 3D experiment</span></section>
+<div class="workspace">
+<section class="stage" aria-labelledby="stage-title">
+<div class="stage-top"><div><h2 id="stage-title">Simulation</h2><p id="scene-caption">Open water</p></div><button id="play" type="button" aria-pressed="true">Pause</button></div>
+<div id="viewport" class="viewport"><p id="fallback" role="status" hidden>3D rendering is unavailable. Try a WebGL 2 enabled browser or explore the motion controls below.</p></div>
+<div class="stage-bottom"><span id="motion-caption">Gentle current</span><span id="status" role="status">Preparing scene</span></div>
+</section>
+<aside class="inspector" aria-label="Simulation controls">
+<h2>Motion controls</h2>
+<div class="group"><label for="motion">Swim pattern</label><select id="motion"><option value="glide">Gentle current</option><option value="orbit">Circular orbit</option><option value="weave">Reef weave</option></select></div>
+<div class="group"><label for="speed">Speed <output id="speed-value" for="speed">1.0×</output></label><input id="speed" type="range" min="0.25" max="2" step="0.25" value="1"></div>
+<div class="group"><label for="scene">Water environment</label><select id="scene"><option value="ocean">Open water</option><option value="reef">Coral light</option><option value="deep">Midnight blue</option></select></div>
+<div class="group"><label for="fish-color">Fish color</label><select id="fish-color"><option value="copper">Copper &amp; cobalt</option><option value="jade">Jade &amp; mint</option><option value="violet">Violet &amp; rose</option></select></div>
+<div class="group"><label for="view">View angle</label><select id="view"><option value="profile">Side profile</option><option value="three-quarter">Three-quarter</option><option value="above">Above</option></select></div>
+<button id="reset" class="reset" type="button">Reset controls</button>
+</aside>
+</div>
+<section class="details"><h2>About this experiment</h2><p>Every fin and surface is constructed in code. Motion patterns alter the fish's position and orientation; the environment and palette controls change its presentation without external textures or image downloads.</p></section>
+</main>
+<footer>Current Lab · An independent open-source motion study.</footer>
+</body>
+</html>
